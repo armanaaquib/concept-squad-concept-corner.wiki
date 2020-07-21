@@ -1,1 +1,1 @@
-\- by Concept Squad
+\- By Concept Squad
