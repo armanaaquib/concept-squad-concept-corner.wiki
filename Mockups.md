@@ -1,4 +1,4 @@
-# Mockups
+
 
 - ## Landing page when not logged in
 
