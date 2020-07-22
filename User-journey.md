@@ -1,3 +1,3 @@
 
 
-![User journey](https://user-images.githubusercontent.com/41767214/88014212-06c0db00-cb3c-11ea-9ef6-defa55740ff5.jpg)
+![User journey](https://user-images.githubusercontent.com/58027046/88185034-10883280-cc51-11ea-990b-0847dafa977e.png)
