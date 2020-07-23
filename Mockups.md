@@ -23,13 +23,13 @@
 ![landing-page-when-logged-in](https://user-images.githubusercontent.com/26194323/88244508-aeabe500-ccb1-11ea-8743-cbb9a662304d.png)
 
 
-- ## Question page when logged in
+- ## Question page when logged in 
 
 
 ![question page logged in](https://user-images.githubusercontent.com/26194323/88015171-3d97f080-cb3e-11ea-94d8-f0a53e726f53.png)
 
 
-- ## Post question Page
+- <h2 id="post-question">Post question Page</h2>
 
 
 ![post page](https://user-images.githubusercontent.com/26194323/88015312-864fa980-cb3e-11ea-9f97-6802f9c26cb8.png)
