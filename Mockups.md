@@ -11,7 +11,7 @@
 ![question page when not logged in](https://user-images.githubusercontent.com/26194323/88015078-104b4280-cb3e-11ea-8f7e-3b79bda81032.png)
 
 
-- ## Confirmation of details after signup 
+- <h2 id="confirm-details">Confirmation of details after signup</h2>
 
 
 ![signup confirmation](https://user-images.githubusercontent.com/26194323/88251688-33562d80-ccc9-11ea-8c0a-9007b923971e.png)
