@@ -15,7 +15,7 @@
 - ## Confirmation of details after signup
 
 
-![signup confirmation](https://user-images.githubusercontent.com/26194323/88245002-229abd00-ccb3-11ea-8a61-f0b21d984647.png)
+![signup confirmation](https://user-images.githubusercontent.com/26194323/88251688-33562d80-ccc9-11ea-8c0a-9007b923971e.png)
 
 
 - ## Landing page when logged in
