@@ -45,13 +45,13 @@
 - ## Edit profile
 
 
-![edit profile](https://user-images.githubusercontent.com/26194323/88245509-16176400-ccb5-11ea-9020-a01f265c61fb.png)
+![edit profile](https://user-images.githubusercontent.com/26194323/88251571-dc505880-ccc8-11ea-8fb3-5d9c4c0f8e8b.png)
 
 
 - ## Edit profile when a required field is empty
 
 
-![edit profile](https://user-images.githubusercontent.com/26194323/88245430-cb95e780-ccb4-11ea-9245-ca0e18e09b8e.png)
+![edit profile](https://user-images.githubusercontent.com/26194323/88251534-b6c34f00-ccc8-11ea-9466-ba7f02161076.png)
 
 
 - ## Activity Page
