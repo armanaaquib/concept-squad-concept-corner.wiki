@@ -17,7 +17,7 @@
 ![signup confirmation](https://user-images.githubusercontent.com/26194323/88251688-33562d80-ccc9-11ea-8c0a-9007b923971e.png)
 
 
-- ## Landing page when logged in
+- ## Landing page when logged in  <span id="landing-page-when-logged-in"></span>
 
 
 ![landing-page-when-logged-in](https://user-images.githubusercontent.com/26194323/88244508-aeabe500-ccb1-11ea-8743-cbb9a662304d.png)
