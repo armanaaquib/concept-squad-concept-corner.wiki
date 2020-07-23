@@ -1,6 +1,6 @@
 
 
-- ## Landing page when not logged in <span id="landing-page-when-not-logged-in"></span>
+- <h2 id="landing-page-when-not-logged-in">Landing page when not logged in</h2>
 
 ![landing-page-when-not-logged-in](https://user-images.githubusercontent.com/26194323/88244422-760c0b80-ccb1-11ea-8ed7-75c7b23f799c.png)
 
@@ -11,13 +11,13 @@
 ![question page when not logged in](https://user-images.githubusercontent.com/26194323/88015078-104b4280-cb3e-11ea-8f7e-3b79bda81032.png)
 
 
-- ## Confirmation of details after signup
+- ## Confirmation of details after signup 
 
 
 ![signup confirmation](https://user-images.githubusercontent.com/26194323/88251688-33562d80-ccc9-11ea-8c0a-9007b923971e.png)
 
 
-- ## Landing page when logged in  <span id="landing-page-when-logged-in"></span>
+- <h2 id="landing-page-when-logged-in">Landing page when logged in</h2>
 
 
 ![landing-page-when-logged-in](https://user-images.githubusercontent.com/26194323/88244508-aeabe500-ccb1-11ea-8743-cbb9a662304d.png)
