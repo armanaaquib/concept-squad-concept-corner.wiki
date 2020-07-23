@@ -1,5 +1,4 @@
 
-
 - <h2 id="landing-page-when-not-logged-in">Landing page when not logged in</h2>
 
 ![landing-page-when-not-logged-in](https://user-images.githubusercontent.com/26194323/88244422-760c0b80-ccb1-11ea-8ed7-75c7b23f799c.png)
@@ -23,7 +22,7 @@
 ![landing-page-when-logged-in](https://user-images.githubusercontent.com/26194323/88244508-aeabe500-ccb1-11ea-8743-cbb9a662304d.png)
 
 
-- ## Question page when logged in 
+- <h2 id="question-page-logged-in">Question page when logged in</h2>
 
 
 ![question page logged in](https://user-images.githubusercontent.com/26194323/88015171-3d97f080-cb3e-11ea-94d8-f0a53e726f53.png)
