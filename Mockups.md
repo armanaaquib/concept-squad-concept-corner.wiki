@@ -45,7 +45,13 @@
 - ## Edit profile
 
 
-![edit profile](https://user-images.githubusercontent.com/26194323/88015286-7afc7e00-cb3e-11ea-8dee-e218a7bd0f84.png)
+![edit profile](https://user-images.githubusercontent.com/26194323/88245509-16176400-ccb5-11ea-9020-a01f265c61fb.png)
+
+
+- ## Edit profile when a required field is empty
+
+
+![edit profile](https://user-images.githubusercontent.com/26194323/88245430-cb95e780-ccb4-11ea-9245-ca0e18e09b8e.png)
 
 
 - ## Activity Page
