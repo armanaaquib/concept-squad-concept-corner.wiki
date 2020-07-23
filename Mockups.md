@@ -3,7 +3,7 @@
 - ## Landing page when not logged in
 
 
-![landing-page-when-not-logged-in](https://user-images.githubusercontent.com/26194323/88014954-bea2b800-cb3d-11ea-9ac8-4ed427fb19ff.png)
+![landing-page-when-not-logged-in](https://user-images.githubusercontent.com/26194323/88244422-760c0b80-ccb1-11ea-8ed7-75c7b23f799c.png)
 
 
 - ## Question page when not logged in
@@ -21,7 +21,7 @@
 - ## Landing page when logged in
 
 
-![landing-page-when-logged-in](https://user-images.githubusercontent.com/26194323/88015121-248f3f80-cb3e-11ea-975c-68265545b47f.png)
+![landing-page-when-logged-in](https://user-images.githubusercontent.com/26194323/88244508-aeabe500-ccb1-11ea-8743-cbb9a662304d.png)
 
 
 - ## Question page when logged in
