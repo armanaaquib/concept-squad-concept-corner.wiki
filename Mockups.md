@@ -1,7 +1,6 @@
 
 
-- ## Landing page when not logged in
-
+- ## Landing page when not logged in <span id="landing-page-when-not-logged-in"></span>
 
 ![landing-page-when-not-logged-in](https://user-images.githubusercontent.com/26194323/88244422-760c0b80-ccb1-11ea-8ed7-75c7b23f799c.png)
 
@@ -58,9 +57,4 @@
 
 
 ![activity page](https://user-images.githubusercontent.com/26194323/88015255-6b7d3500-cb3e-11ea-847a-ab51fecb6d4e.png)
-
-
-<h4 id="hi"> Prerequisites </h4>
-
-
 
