@@ -29,8 +29,9 @@
 > Few Context requires creating a mock session object, Every Context has a new session object which can be extracted in the describe 
 > block and used in before each.
 
-- ### File based storage : 
-> We are using SQLite3 which is file based database.It is not persistent on the production environment.It can be resolved by using sever- > > client based database such as : MySQL and PostgreSQL.   
+- ### File-based storage : 
+>  We are using SQLite3 which is a file-based database. It is not persistent in the production environment. 
+>    It can be resolved by using sever- client-based databases such as MySQL and PostgreSQL.   
 
 
 
